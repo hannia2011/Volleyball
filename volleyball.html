@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Volleyball</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e3a8a,#312e81);
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:110px;
+font-weight:800;
+text-transform:uppercase;
+letter-spacing:5px;
+}
+
+.hero p{
+font-size:24px;
+margin-top:15px;
+opacity:.9;
+}
+
+.imagen{
+width:90%;
+height:450px;
+margin:40px auto;
+border-radius:25px;
+border:4px solid white;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+background:rgba(255,255,255,.1);
+}
+
+section{
+padding:80px 10%;
+}
+
+.titulo{
+font-size:50px;
+margin-bottom:25px;
+color:#67e8f9;
+}
+
+.caja{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:35px;
+border-radius:25px;
+line-height:1.9;
+}
+
+.tarjetas{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.tarjeta{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+transition:.4s;
+}
+
+.tarjeta:hover{
+transform:translateY(-10px);
+}
+
+.tarjeta h2{
+color:#67e8f9;
+margin-bottom:15px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,.3);
+margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>EL VOLLEYBALL</h1>
+
+<p>
+Historia, reglas y leyendas de uno de los deportes más emocionantes del mundo 🏐
+</p>
+
+<img src="volleyball.png"
+class="imagen">
+
+</div>
+
+</header>
+
+<section>
+
+<h1 class="titulo">¿QUÉ ES EL VOLLEYBALL?</h1>
+
+<div class="caja">
+
+El volleyball es un deporte de equipo en el que dos conjuntos de seis jugadores
+se enfrentan tratando de pasar un balón por encima de una red y hacerlo tocar
+el suelo del campo contrario.
+
+Fue creado en el año <b>1895</b> por <b>William G. Morgan</b> en Estados Unidos.
+Su objetivo era crear un deporte menos físico que el baloncesto, pero igualmente
+divertido y competitivo.
+
+Actualmente es uno de los deportes más practicados del mundo y forma parte de
+los Juegos Olímpicos.
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="titulo">MEJORES JUGADORES DE LA HISTORIA</h1>
+
+<div class="tarjetas">
+
+<div class="tarjeta">
+<h2>Karch Kiraly</h2>
+<p>
+Considerado por muchos el mejor jugador de volleyball de todos los tiempos.
+Ganó múltiples campeonatos y medallas olímpicas.
+</p>
+</div>
+
+<div class="tarjeta">
+<h2>Giba</h2>
+<p>
+Leyenda brasileña reconocida por su talento, liderazgo y habilidad ofensiva.
+</p>
+</div>
+
+<div class="tarjeta">
+<h2>Sergio Santos</h2>
+<p>
+Uno de los mejores jugadores defensivos de la historia y referente mundial.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="titulo">REGLAS BÁSICAS</h1>
+
+<div class="tarjetas">
+
+<div class="tarjeta">
+<h2>🏐 Tres toques</h2>
+<p>
+Cada equipo puede tocar el balón un máximo de tres veces antes de enviarlo al otro lado.
+</p>
+</div>
+
+<div class="tarjeta">
+<h2>🚫 No retener</h2>
+<p>
+El balón no puede ser sujetado ni acompañado durante el golpe.
+</p>
+</div>
+
+<div class="tarjeta">
+<h2>📏 La red</h2>
+<p>
+Los jugadores no pueden tocar la red durante una jugada.
+</p>
+</div>
+
+<div class="tarjeta">
+<h2>🏆 Objetivo</h2>
+<p>
+Gana el equipo que consigue más sets durante el partido.
+</p>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
